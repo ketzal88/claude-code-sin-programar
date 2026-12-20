@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+<title id="t">Del pedido a publicado</title>
+<desc id="d">Tres pasos: escribís el pedido en palabras, Claude lo prueba, y el cambio se guarda en GitHub después de pasar el control de claves.</desc>
+<style>
+text{font-family:Inter,-apple-system,"Segoe UI",system-ui,sans-serif}
+.n{font-size:13px;fill:#8B93A7;font-weight:700;letter-spacing:.14em}
+.t{font-size:24px;fill:#F4F6FB;font-weight:700}
+.s{font-size:15px;fill:#A9B1C6}
+.g{font-size:13px;fill:#F2C2AF;font-weight:600}
+.dot{offset-path:path("M300 130 H900");animation:run 6s cubic-bezier(.6,0,.4,1) infinite}
+.c1{animation:on1 6s infinite}.c2{animation:on2 6s infinite}.c3{animation:on3 6s infinite}
+.dash{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+@keyframes run{0%{offset-distance:0%;opacity:0}6%{opacity:1}45%{offset-distance:50%}55%{offset-distance:50%}94%{opacity:1}100%{offset-distance:100%;opacity:0}}
+@keyframes on1{0%,20%{stroke:#2546F5;fill:#16203F}30%,100%{stroke:#2A3142;fill:#12151D}}
+@keyframes on2{0%,38%{stroke:#2A3142;fill:#12151D}45%,62%{stroke:#2546F5;fill:#16203F}70%,100%{stroke:#2A3142;fill:#12151D}}
+@keyframes on3{0%,85%{stroke:#2A3142;fill:#12151D}92%,100%{stroke:#4ADE80;fill:#122A1E}}
+@keyframes flow{to{stroke-dashoffset:-28}}
+</style>
+<rect width="1200" height="300" rx="18" fill="#0B0D12"/>
+<path class="dash" d="M300 130 H900" stroke="#2A3142" stroke-width="2" fill="none"/>
+<circle class="dot" r="7" fill="#D97757"/>
+<g transform="translate(810 130)"><rect x="-76" y="-16" width="152" height="32" rx="16" fill="#0B0D12" stroke="#D97757"/><path d="M-58 -7 l7 -3 7 3 v5 c0 5 -3 8 -7 9 c-4 -1 -7 -4 -7 -9z" fill="none" stroke="#D97757" stroke-width="1.6"/><text x="-40" y="5" class="g">control de claves</text></g>
+<rect class="c1" x="60" y="70" width="240" height="120" rx="16" stroke-width="2"/>
+<text x="84" y="106" class="n">01 · PEDIDO</text><text x="84" y="142" class="t">Lo pedís</text><text x="84" y="170" class="s">en palabras, sin código</text>
+<rect class="c2" x="480" y="70" width="240" height="120" rx="16" stroke-width="2"/>
+<text x="504" y="106" class="n">02 · PRUEBA</text><text x="504" y="142" class="t">Claude lo prueba</text><text x="504" y="170" class="s">y te dice qué comprobó</text>
+<rect class="c3" x="900" y="70" width="240" height="120" rx="16" stroke-width="2"/>
+<text x="924" y="106" class="n">03 · PUBLICADO</text><text x="924" y="142" class="t">Queda guardado</text><text x="924" y="170" class="s">en tu GitHub, con historial</text>
+<text x="600" y="250" text-anchor="middle" class="s">Antes de pagar algo, publicar o borrar archivos, Claude te pregunta.</text>
+</svg>

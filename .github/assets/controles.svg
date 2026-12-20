@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t d">
+<title id="t">Cada cambio pasa por controles</title>
+<desc id="d">Un cambio de Claude pasa por cuatro controles: prueba con evidencia, escaneo de claves antes de subir, guardado de cada avance y un trinquete que no deja empeorar la calidad.</desc>
+<style>
+text{font-family:Inter,-apple-system,"Segoe UI",system-ui,sans-serif}
+.h{font-size:22px;fill:#F4F6FB;font-weight:700}
+.t{font-size:18px;fill:#F4F6FB;font-weight:700}
+.s{font-size:14px;fill:#A9B1C6}
+.f{font-size:12px;fill:#6E7790;font-family:ui-monospace,"SF Mono",Consolas,monospace}
+.card{fill:#12151D;stroke:#2A3142;stroke-width:2}
+.ok{opacity:0;transform-box:fill-box;transform-origin:center}
+.k1{animation:k 8s infinite}.k2{animation:k 8s 1s infinite}.k3{animation:k 8s 2s infinite}.k4{animation:k 8s 3s infinite}
+.b1{animation:b 8s infinite}.b2{animation:b 8s 1s infinite}.b3{animation:b 8s 2s infinite}.b4{animation:b 8s 3s infinite}
+.scan{animation:scan 8s linear infinite}
+.chip{animation:chip 8s ease-in-out infinite}
+@keyframes k{0%,8%{opacity:0;transform:scale(.4)}12%,85%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
+@keyframes b{0%,6%{stroke:#2A3142}9%{stroke:#2546F5}14%,85%{stroke:#2E6B4A}95%,100%{stroke:#2A3142}}
+@keyframes scan{0%{transform:translateX(0);opacity:0}4%{opacity:1}55%{transform:translateX(1060px);opacity:1}60%,100%{transform:translateX(1060px);opacity:0}}
+@keyframes chip{0%,60%{fill:#16203F;stroke:#2546F5}66%,90%{fill:#122A1E;stroke:#4ADE80}100%{fill:#16203F;stroke:#2546F5}}
+</style>
+<rect width="1200" height="340" rx="18" fill="#0B0D12"/>
+<text x="60" y="58" class="h">Cada cambio de Claude pasa por controles</text>
+<rect class="chip" x="904" y="34" width="236" height="34" rx="17" stroke-width="1.5"/>
+<path transform="translate(926 44)" d="M7 0l1.7 5.3L14 7l-5.3 1.7L7 14l-1.7-5.3L0 7l5.3-1.7z" fill="#D97757"/>
+<text x="948" y="56" class="s" style="fill:#E6EAF5">un cambio de tu proyecto</text>
+<rect class="scan" x="60" y="96" width="20" height="200" rx="10" fill="#2546F5" fill-opacity=".22"/>
+<g><rect class="card b1" x="60" y="96" width="250" height="200" rx="16"/>
+<text x="84" y="140" class="t">Prueba antes de "listo"</text><text x="84" y="168" class="s">Cada resultado dice qué se</text><text x="84" y="188" class="s">comprobó y qué no.</text><text x="84" y="270" class="f">evidence-states.md</text>
+<g class="ok k1"><circle cx="276" cy="265" r="14" fill="#4ADE80"/><path d="M269 265l5 5 9-10" stroke="#0B0D12" stroke-width="3" fill="none"/></g></g>
+<g><rect class="card b2" x="330" y="96" width="250" height="200" rx="16"/>
+<text x="354" y="140" class="t">Frena tus claves</text><text x="354" y="168" class="s">Antes de subir a GitHub,</text><text x="354" y="188" class="s">busca claves y contraseñas.</text><text x="354" y="270" class="f">.githooks/pre-push</text>
+<g class="ok k2"><circle cx="546" cy="265" r="14" fill="#4ADE80"/><path d="M539 265l5 5 9-10" stroke="#0B0D12" stroke-width="3" fill="none"/></g></g>
+<g><rect class="card b3" x="600" y="96" width="250" height="200" rx="16"/>
+<text x="624" y="140" class="t">Guarda cada avance</text><text x="624" y="168" class="s">Lo que funciona queda subido.</text><text x="624" y="188" class="s">Seguís desde el celular.</text><text x="624" y="270" class="f">close-protocol.md</text>
+<g class="ok k3"><circle cx="816" cy="265" r="14" fill="#4ADE80"/><path d="M809 265l5 5 9-10" stroke="#0B0D12" stroke-width="3" fill="none"/></g></g>
+<g><rect class="card b4" x="870" y="96" width="270" height="200" rx="16"/>
+<text x="894" y="140" class="t">Te pregunta antes</text><text x="894" y="168" class="s">Pagar, publicar o borrar,</text><text x="894" y="188" class="s">siempre con tu "sí".</text><text x="894" y="270" class="f">CLAUDE.md</text>
+<g class="ok k4"><circle cx="1106" cy="265" r="14" fill="#4ADE80"/><path d="M1099 265l5 5 9-10" stroke="#0B0D12" stroke-width="3" fill="none"/></g></g>
+</svg>

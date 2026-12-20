@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+<style>text{font-family:Inter,-apple-system,"Segoe UI",system-ui,sans-serif}</style>
+<defs>
+<radialGradient id="g" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2546F5" stop-opacity=".6"/><stop offset="1" stop-color="#2546F5" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#D97757" stop-opacity=".4"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1A1E2A"/></pattern>
+</defs>
+<rect width="1280" height="640" fill="#0B0D12"/><rect width="1280" height="640" fill="url(#p)" opacity=".7"/>
+<ellipse cx="1000" cy="200" rx="520" ry="360" fill="url(#g)"/><ellipse cx="1180" cy="620" rx="360" ry="220" fill="url(#g2)"/>
+<path transform="translate(96 150) scale(2.2)" d="M9 0l2.2 6.8L18 9l-6.8 2.2L9 18l-2.2-6.8L0 9l6.8-2.2z" fill="#D97757"/>
+<text x="96" y="300" font-size="92" font-weight="800" fill="#F4F6FB" letter-spacing="-2">Code Framework</text>
+<text x="96" y="370" font-size="34" fill="#B8C0D4">Construí con Claude sin saber programar.</text>
+<text x="96" y="416" font-size="34" fill="#B8C0D4">Reglas y controles que prueban, cuidan tus claves</text>
+<text x="96" y="462" font-size="34" fill="#B8C0D4">y guardan cada avance.</text>
+<rect x="96" y="520" width="380" height="56" rx="28" fill="#2546F5"/>
+<text x="286" y="556" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">gabiuccello.com/framework</text>
+</svg>

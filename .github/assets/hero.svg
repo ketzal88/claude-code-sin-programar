@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="t d">
+<title id="t">Code Framework</title>
+<desc id="d">Ventana de la app de Claude: alguien escribe un pedido en palabras y Claude responde que creó la página, la probó y la subió a GitHub.</desc>
+<style>
+text{font-family:Inter,-apple-system,"Segoe UI",system-ui,sans-serif}
+.k{font-size:15px;fill:#8B93A7;letter-spacing:.14em;font-weight:600}
+.h{font-size:54px;fill:#F4F6FB;font-weight:800;letter-spacing:-.02em}
+.s{font-size:22px;fill:#B8C0D4}
+.tag{font-size:14px;fill:#C9D3FF;font-weight:600}
+.u{font-size:17px;fill:#F4F6FB}
+.c{font-size:16px;fill:#D5DAE6}
+.m{font-size:13px;fill:#6E7790}
+.cur{animation:blink 1s steps(1) infinite}
+.cov{animation:type 10s steps(46) infinite}
+.l1,.l2,.l3,.l4{opacity:0}
+.l1{animation:a1 10s infinite}.l2{animation:a2 10s infinite}.l3{animation:a3 10s infinite}.l4{animation:a4 10s infinite}
+.glow{animation:pulse 5s ease-in-out infinite alternate}
+@keyframes blink{50%{opacity:0}}
+@keyframes type{0%{transform:translateX(0)}30%,100%{transform:translateX(480px)}}
+@keyframes a1{0%,36%{opacity:0;transform:translateY(6px)}40%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes a2{0%,46%{opacity:0;transform:translateY(6px)}50%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes a3{0%,56%{opacity:0;transform:translateY(6px)}60%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes a4{0%,66%{opacity:0;transform:translateY(6px)}70%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes pulse{from{opacity:.35}to{opacity:.7}}
+</style>
+<defs>
+<radialGradient id="g" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2546F5" stop-opacity=".55"/><stop offset="1" stop-color="#2546F5" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#D97757" stop-opacity=".35"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1A1E2A" stroke-width="1"/></pattern>
+<clipPath id="bub"><rect x="604" y="122" width="512" height="60" rx="12"/></clipPath>
+<clipPath id="win"><rect x="580" y="58" width="560" height="344" rx="14"/></clipPath>
+</defs>
+<rect width="1200" height="460" rx="18" fill="#0B0D12"/>
+<rect width="1200" height="460" rx="18" fill="url(#p)" opacity=".6"/>
+<ellipse class="glow" cx="860" cy="230" rx="420" ry="260" fill="url(#g)"/>
+<ellipse cx="1080" cy="420" rx="260" ry="160" fill="url(#g2)"/>
+<text x="60" y="118" class="k">CLAUDE CODE · SIN PROGRAMAR</text>
+<text x="60" y="186" class="h">Code Framework</text>
+<text x="60" y="232" class="s">Construí webs, apps y automatizaciones</text>
+<text x="60" y="262" class="s">pidiéndole a Claude en palabras.</text>
+<text x="60" y="292" class="s">Las reglas y los controles cuidan que ande.</text>
+<g transform="translate(60 330)">
+<rect width="168" height="36" rx="18" fill="#2546F5" fill-opacity=".18" stroke="#2546F5"/><text x="84" y="23" text-anchor="middle" class="tag">Prueba antes de "listo"</text>
+<rect x="180" width="132" height="36" rx="18" fill="#2546F5" fill-opacity=".18" stroke="#2546F5"/><text x="246" y="23" text-anchor="middle" class="tag">Frena tus claves</text>
+<rect x="324" width="152" height="36" rx="18" fill="#D97757" fill-opacity=".16" stroke="#D97757"/><text x="400" y="23" text-anchor="middle" class="tag" style="fill:#F2C2AF">Desde el celular</text>
+</g>
+<g clip-path="url(#win)">
+<rect x="580" y="58" width="560" height="344" fill="#12151D"/>
+<rect x="580" y="58" width="560" height="40" fill="#171B25"/>
+<circle cx="604" cy="78" r="6" fill="#FF5F57"/><circle cx="624" cy="78" r="6" fill="#FEBC2E"/><circle cx="644" cy="78" r="6" fill="#28C840"/>
+<text x="860" y="83" text-anchor="middle" class="m">Code · code-framework-tu-usuario</text>
+<rect x="604" y="122" width="512" height="60" rx="12" fill="#1C2130"/>
+<text x="624" y="158" class="u">Quiero una landing con botón de WhatsApp ↵</text>
+<g clip-path="url(#bub)"><rect class="cov" x="620" y="136" width="490" height="34" fill="#1C2130"/></g>
+<g class="l1"><path transform="translate(608 206)" d="M9 0l2.2 6.8L18 9l-6.8 2.2L9 18l-2.2-6.8L0 9l6.8-2.2z" fill="#D97757"/><text x="636" y="221" class="c">Dale. La armo y la pruebo antes de publicarla.</text></g>
+<g class="l2"><text x="636" y="262" class="c"><tspan fill="#4ADE80">✓</tspan>  Página creada: index.html y estilos</text></g>
+<g class="l3"><text x="636" y="294" class="c"><tspan fill="#4ADE80">✓</tspan>  Probada en pantalla de celular</text></g>
+<g class="l4"><text x="636" y="326" class="c"><tspan fill="#4ADE80">✓</tspan>  Sin claves en el código · subida a GitHub</text></g>
+<rect x="604" y="352" width="512" height="34" rx="10" fill="#0F1218" stroke="#242A38"/>
+<text x="620" y="374" class="m">Escribile a Claude…</text>
+<rect class="cur" x="742" y="362" width="2" height="16" fill="#2546F5"/>
+</g>
+<rect x="580.5" y="58.5" width="559" height="343" rx="14" fill="none" stroke="#2A3142"/>
+</svg>

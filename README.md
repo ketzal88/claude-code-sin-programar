@@ -6,7 +6,7 @@
 
 **Code Framework es un conjunto de reglas y controles para Claude Code, el asistente de Anthropic que escribe programas a partir de pedidos en palabras. Sirve para que personas que no saben programar construyan webs, apps y automatizaciones desde la app de Claude, en la computadora o en el celular. Con el framework, Claude prueba lo que hace antes de decir "listo", no sube claves a GitHub, guarda cada avance y pregunta antes de pagar, publicar o borrar.** Este repositorio es una muestra gratuita y parcial: trae un `CLAUDE.md` de ejemplo, dos reglas y 3 de los 10 pedidos de la versión completa. Lo creó Gabi Uccello, fundador de la agencia Worker.
 
-**[Conseguí la versión completa y tu sesión 1:1 en gabiuccello.com/framework →](https://www.gabiuccello.com/framework/)**
+**[Conseguí la versión completa en gabiuccello.com/framework →](https://www.gabiuccello.com/framework/)**
 
 ---
 
@@ -57,11 +57,11 @@ Sí. Claude Code se usa desde la sección **Code** de la app de Claude: escribí
 | Subida a GitHub al cerrar cada sesión | No | Sí |
 | Pedidos para copiar y pegar | 3 | 10 |
 | Copia privada en GitHub lista para la app de Claude | No | Sí |
-| Guía paso a paso (cuenta de GitHub, conexión, primer pedido) | No | Sí |
-| Sesión 1:1 de 30 minutos | No | De regalo si comprás dentro del plazo que marca la página |
+| Guía paso a paso para instalar y arrancar solo (cuenta de GitHub, conexión, primer pedido, qué hacer si algo se traba) | No | Sí |
+| Sesión 1:1 de 1 hora | No | Opcional: USD 50 si la sumás al comprar, USD 150 suelta |
 | Actualizaciones | No | 6 meses |
 
-La versión completa cuesta USD 50 en un solo pago, o $82.500 por Mercado Pago. La suscripción a Claude (plan Pro o superior) no está incluida.
+La versión completa cuesta USD 50 en un solo pago, o $82.500 por Mercado Pago. La instalación y el trabajo los hacés por tu cuenta, con la guía y con Claude: no hace falta ninguna llamada. Si querés armar un plan con alguien, al comprar podés sumar una sesión 1:1 de 1 hora por USD 50 (suelta cuesta USD 150). La suscripción a Claude (plan Pro o superior) no está incluida.
 
 **[Ver la versión completa →](https://www.gabiuccello.com/framework/)**
 
@@ -81,7 +81,7 @@ Una cuenta de Claude con plan Pro o superior, una cuenta gratuita de GitHub y la
 
 ### ¿Alcanza con la muestra?
 
-Alcanza para ver cómo trabaja Claude con estas reglas y para un primer proyecto chico. La versión completa suma el control automático de claves, las 14 reglas del núcleo, los 10 pedidos, la copia privada lista para usar, la guía y la sesión 1:1.
+Alcanza para ver cómo trabaja Claude con estas reglas y para un primer proyecto chico. La versión completa suma el control automático de claves, las 14 reglas del núcleo, los 10 pedidos, la copia privada lista para usar y la guía para instalar y arrancar solo. La sesión 1:1 es opcional.
 
 ### ¿Code Framework es un producto de Anthropic?
 
@@ -95,6 +95,6 @@ Sí. Lo que construís con la muestra o con la versión completa es tuyo y lo po
 
 ## In English
 
-**This is a free, partial sample of Code Framework, a set of rules and guards for Claude Code that lets people who cannot code build websites, apps and automations from the Claude app.** It includes an example `CLAUDE.md`, two rules (test before saying "done", keep secrets out of the code) and 3 copy-paste prompts, all in Spanish. The full version (Spanish) adds an automatic secret scan before every push, the 14 core rules, 10 prompts, a private GitHub copy, a step-by-step guide and a 1:1 session: [gabiuccello.com/framework](https://www.gabiuccello.com/framework/).
+**This is a free, partial sample of Code Framework, a set of rules and guards for Claude Code that lets people who cannot code build websites, apps and automations from the Claude app.** It includes an example `CLAUDE.md`, two rules (test before saying "done", keep secrets out of the code) and 3 copy-paste prompts, all in Spanish. The full version (Spanish) adds an automatic secret scan before every push, the 14 core rules, 10 prompts, a private GitHub copy and a self-serve step-by-step guide (USD 50). An optional 1-hour 1:1 session is USD 50 when added at checkout, USD 150 on its own: [gabiuccello.com/framework](https://www.gabiuccello.com/framework/).
 
 <p align="center"><a href="https://www.gabiuccello.com/framework/"><b>Conseguí Code Framework →</b></a></p>

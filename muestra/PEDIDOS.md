@@ -1,6 +1,6 @@
 # 3 pedidos para arrancar (muestra)
 
-Estos son 3 de los 10 pedidos que trae [Code Framework](https://www.gabiuccello.com/framework/). Cada uno está listo para copiar y pegar en una sesión de Claude Code, desde la app de escritorio o desde el celular. Cambiá lo que está entre corchetes `[ ]` por tus datos. Si no tenés un dato, dejalo así: Claude te lo va a preguntar.
+Estos son 3 de los 10 pedidos que trae el [Kit Construí con IA](https://www.gabiuccello.com/framework/). Cada uno está listo para copiar y pegar en una sesión de Claude Code, desde la app de escritorio o desde el celular. Cambiá lo que está entre corchetes `[ ]` por tus datos. Si no tenés un dato, dejalo así: Claude te lo va a preguntar.
 
 Tres consejos que sirven para todos:
 

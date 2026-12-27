@@ -1,6 +1,6 @@
 # Mi proyecto
 
-<!-- Ejemplo mínimo de CLAUDE.md, tomado de Code Framework. Claude Code lee este archivo al empezar cada sesión. Copialo a la raíz de tu proyecto y completá las secciones vacías. -->
+<!-- Ejemplo mínimo de CLAUDE.md, tomado del Kit Construí con IA. Claude Code lee este archivo al empezar cada sesión. Copialo a la raíz de tu proyecto y completá las secciones vacías. -->
 
 ## Con quién trabajás
 

@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 Gabriel Uccello. Todos los derechos reservados.
 
-Este repositorio es una muestra parcial de Code Framework, un producto pago que se vende en https://www.gabiuccello.com/framework/. Este texto explica en palabras simples qué podés hacer con la muestra. No es asesoramiento legal.
+Este repositorio es una muestra parcial del Kit Construí con IA, un producto pago que se vende en https://www.gabiuccello.com/framework/. Este texto explica en palabras simples qué podés hacer con la muestra. No es asesoramiento legal.
 
 ## Podés
 
@@ -20,4 +20,4 @@ Este repositorio es una muestra parcial de Code Framework, un producto pago que 
 
 La muestra se entrega tal como está. Ayuda a trabajar con más orden, pero no garantiza que lo que construyas funcione sin errores ni que sea seguro.
 
-Claude y Claude Code son productos de Anthropic, con sus propias condiciones de uso. Code Framework no está hecho ni respaldado por Anthropic.
+Claude y Claude Code son productos de Anthropic, con sus propias condiciones de uso. El Kit Construí con IA no está hecho ni respaldado por Anthropic.

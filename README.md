@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.gabiuccello.com/framework/"><img src=".github/assets/hero.svg" alt="Code Framework: alguien le pide a Claude una landing con botón de WhatsApp y Claude responde que la creó, la probó en pantalla de celular y la subió a GitHub sin claves en el código." width="100%"></a>
+  <a href="https://www.gabiuccello.com/framework/"><img src=".github/assets/hero.svg" alt="Kit Construí con IA: alguien le pide a Claude una landing con botón de WhatsApp y Claude responde que la creó, la probó en pantalla de celular y la subió a GitHub sin claves en el código." width="100%"></a>
 </p>
 
-# Claude Code sin programar: muestra gratis de Code Framework
+# Claude Code sin programar: muestra gratis del Kit Construí con IA
 
-**Code Framework es un conjunto de reglas y controles para Claude Code, el asistente de Anthropic que escribe programas a partir de pedidos en palabras. Sirve para que personas que no saben programar construyan webs, apps y automatizaciones desde la app de Claude, en la computadora o en el celular. Con el framework, Claude prueba lo que hace antes de decir "listo", no sube claves a GitHub, guarda cada avance y pregunta antes de pagar, publicar o borrar.** Este repositorio es una muestra gratuita y parcial: trae un `CLAUDE.md` de ejemplo, dos reglas y 3 de los 10 pedidos de la versión completa. Lo creó Gabi Uccello, fundador de la agencia Worker.
+**El Kit Construí con IA es un conjunto de reglas y controles para que personas que no saben programar construyan webs, apps y automatizaciones pidiéndoselas a la IA en palabras. La versión completa funciona con Claude y con ChatGPT (Codex); esta muestra está armada para Claude Code, el asistente de Anthropic que escribe programas. Con el kit, Claude prueba lo que hace antes de decir "listo", no sube claves a GitHub, guarda cada avance y pregunta antes de pagar, publicar o borrar.** Este repositorio es una muestra gratuita y parcial: trae un `CLAUDE.md` de ejemplo, dos reglas y 3 de los 10 pedidos de la versión completa. Lo creó Gabi Uccello, fundador de la agencia Worker.
 
 **[Conseguí la versión completa en gabiuccello.com/framework →](https://www.gabiuccello.com/framework/)**
 
@@ -12,9 +12,9 @@
 
 ## ¿Se puede usar Claude Code sin saber programar?
 
-Sí. Claude Code se usa desde la sección **Code** de la app de Claude: escribís en palabras lo que querés ("una landing con botón de WhatsApp") y Claude crea los archivos. El problema para quien no programa es otro: saber si lo que hizo funciona, que no publique una contraseña por error y no perder el trabajo entre sesiones. Para eso están las reglas de Code Framework.
+Sí. Claude Code se usa desde la sección **Code** de la app de Claude: escribís en palabras lo que querés ("una landing con botón de WhatsApp") y Claude crea los archivos. El problema para quien no programa es otro: saber si lo que hizo funciona, que no publique una contraseña por error y no perder el trabajo entre sesiones. Para eso están las reglas del kit.
 
-## ¿Cómo funciona Code Framework?
+## ¿Cómo funciona el Kit Construí con IA?
 
 <p align="center"><img src=".github/assets/flujo.svg" alt="Tres pasos: lo pedís en palabras, Claude lo prueba y te dice qué comprobó, y queda guardado en tu GitHub después de pasar el control de claves." width="100%"></p>
 
@@ -52,24 +52,25 @@ Sí. Claude Code se usa desde la sección **Code** de la app de Claude: escribí
 | | Muestra (este repositorio) | Versión completa |
 |---|---|---|
 | `CLAUDE.md` para no programadores | Ejemplo mínimo | Configurado en tu copia, con el proyecto listo |
-| Reglas | 2, en español | Las 14 reglas del núcleo del framework |
+| Reglas | 2, en español | Las 14 reglas del núcleo del kit |
 | Control automático de claves antes de subir a GitHub | No (solo la regla) | Sí |
 | Subida a GitHub al cerrar cada sesión | No | Sí |
 | Pedidos para copiar y pegar | 3 | 10 |
 | Copia privada en GitHub lista para la app de Claude | No | Sí |
 | Guía paso a paso para instalar y arrancar solo (cuenta de GitHub, conexión, primer pedido, qué hacer si algo se traba) | No | Sí |
 | Sesión 1:1 de 1 hora | No | Opcional: USD 50 si la sumás al comprar, USD 150 suelta |
+| Funciona con ChatGPT (Codex) | No, está armada para Claude | Sí; algunos controles se activan a mano |
 | Actualizaciones | No | 6 meses |
 
-La versión completa cuesta USD 50 en un solo pago, o $82.500 por Mercado Pago. La instalación y el trabajo los hacés por tu cuenta, con la guía y con Claude: no hace falta ninguna llamada. Si querés armar un plan con alguien, al comprar podés sumar una sesión 1:1 de 1 hora por USD 50 (suelta cuesta USD 150). La suscripción a Claude (plan Pro o superior) no está incluida.
+La versión completa cuesta USD 50 en un solo pago, o $82.500 por Mercado Pago. La instalación y el trabajo los hacés por tu cuenta, con la guía y con tu IA: no hace falta ninguna llamada. Si querés armar un plan con alguien, al comprar podés sumar una sesión 1:1 de 1 hora por USD 50 (suelta cuesta USD 150). La suscripción a Claude (plan Pro o superior) o a ChatGPT no está incluida.
 
 **[Ver la versión completa →](https://www.gabiuccello.com/framework/)**
 
 ## Preguntas frecuentes
 
-### ¿Qué es Code Framework?
+### ¿Qué es el Kit Construí con IA?
 
-Es un conjunto de reglas y controles que se instalan en un proyecto de Claude Code para que Claude trabaje con orden: que pruebe, que no publique claves, que guarde cada avance y que pregunte antes de lo importante. Está pensado para personas que no programan.
+Es un conjunto de reglas y controles que vienen adentro de tu proyecto para que la IA trabaje con orden: que pruebe, que no publique claves, que guarde cada avance y que pregunte antes de lo importante. Está pensado para personas que no programan.
 
 ### ¿Tengo que saber programar?
 
@@ -79,13 +80,17 @@ No. Trabajás desde la app de Claude escribiendo en palabras lo que querés. Las
 
 Una cuenta de Claude con plan Pro o superior, una cuenta gratuita de GitHub y la app de Claude. Desde la sección **Code** de la app abrís tu proyecto; después podés seguir desde el celular.
 
+### ¿Funciona con ChatGPT?
+
+La versión completa sí, con Codex, la herramienta de ChatGPT para construir. Las reglas y los pedidos son los mismos que en Claude; algunos controles se activan a mano. Esta muestra está armada para Claude.
+
 ### ¿Alcanza con la muestra?
 
 Alcanza para ver cómo trabaja Claude con estas reglas y para un primer proyecto chico. La versión completa suma el control automático de claves, las 14 reglas del núcleo, los 10 pedidos, la copia privada lista para usar y la guía para instalar y arrancar solo. La sesión 1:1 es opcional.
 
-### ¿Code Framework es un producto de Anthropic?
+### ¿El Kit Construí con IA es un producto de Anthropic o de OpenAI?
 
-No. Es un framework independiente que se usa con Claude Code. Claude Code es de Anthropic y tiene sus propias condiciones de uso.
+No. Es un producto independiente. Claude Code es de Anthropic, ChatGPT y Codex son de OpenAI, y cada uno tiene sus propias condiciones de uso.
 
 ### ¿Lo que construyo es mío?
 
@@ -95,6 +100,6 @@ Sí. Lo que construís con la muestra o con la versión completa es tuyo y lo po
 
 ## In English
 
-**This is a free, partial sample of Code Framework, a set of rules and guards for Claude Code that lets people who cannot code build websites, apps and automations from the Claude app.** It includes an example `CLAUDE.md`, two rules (test before saying "done", keep secrets out of the code) and 3 copy-paste prompts, all in Spanish. The full version (Spanish) adds an automatic secret scan before every push, the 14 core rules, 10 prompts, a private GitHub copy and a self-serve step-by-step guide (USD 50). An optional 1-hour 1:1 session is USD 50 when added at checkout, USD 150 on its own: [gabiuccello.com/framework](https://www.gabiuccello.com/framework/).
+**This is a free, partial sample of Kit Construí con IA ("Build with AI Kit"), a set of rules and guards that lets people who cannot code build websites, apps and automations by asking an AI in plain words.** The full version works with Claude and ChatGPT (Codex); this sample is set up for Claude Code. It includes an example `CLAUDE.md`, two rules (test before saying "done", keep secrets out of the code) and 3 copy-paste prompts, all in Spanish. The full version (Spanish) adds an automatic secret scan before every push, the 14 core rules, 10 prompts, a private GitHub copy and a self-serve step-by-step guide (USD 50). An optional 1-hour 1:1 session is USD 50 when added at checkout, USD 150 on its own: [gabiuccello.com/framework](https://www.gabiuccello.com/framework/).
 
-<p align="center"><a href="https://www.gabiuccello.com/framework/"><b>Conseguí Code Framework →</b></a></p>
+<p align="center"><a href="https://www.gabiuccello.com/framework/"><b>Conseguí el Kit Construí con IA →</b></a></p>
